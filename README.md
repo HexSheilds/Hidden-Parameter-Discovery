@@ -605,4 +605,4 @@ This project currently declares the **ISC** license in `package.json`. If you re
 
 ---
 
-<p align="center">Built for responsible web security research and authorized assessment.</p>
+<p align="center">Built for responsible web security research.</p>
