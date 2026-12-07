@@ -1,0 +1,23 @@
+{
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:140.0) Gecko/20100101 Firefox/140.0",
+  "headers": {
+    "Accept": "text/html,application/xhtml+xml,application/json,*/*"
+  },
+  "cookies": "",
+  "method": "GET",
+  "timeoutMs": 15000,
+  "concurrency": 1,
+  "delayMs": 1000,
+  "randomDelayMs": 0,
+  "requestsPerMinute": 30,
+  "maxRetries": 1,
+  "redirect": "follow",
+  "verifyTls": false,
+  "extraction": {
+    "cookieNames": false,
+    "setCookieNames": false,
+    "headerNames": false,
+    "headerJsonKeys": false,
+    "headerValuePairs": false
+  }
+}

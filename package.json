@@ -1,0 +1,31 @@
+{
+  "name": "hidden-parameter-discovery",
+  "version": "1.0.0",
+  "description": "A Node.js CLI tool for discovering real and potential hidden HTTP parameters.",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "security",
+    "web-security",
+    "parameter-discovery",
+    "hidden-parameters",
+    "reconnaissance"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "acorn": "^8.19.0",
+    "cheerio": "^1.2.0",
+    "tldts": "^7.6.5",
+    "undici": "^7.19.0"
+  },
+  "files": [
+    "README.md",
+    "src/**/*.js",
+    "config/http.json"
+  ]
+}
